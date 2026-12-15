@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AURÈLE</title>
+<meta name="description" content="AURÈLE">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announce" id="announce"></div>
+<header class="site-header" id="top">
+  <nav class="nav-left" id="navLeft" aria-label="Collections"></nav>
+  <a class="brand" href="#top" id="brand" aria-label="AURÈLE">AURÈLE</a>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="fr">FR</button><span>/</span><button data-lang="en">EN</button><span>/</span><button data-lang="zh">中文</button>
+    </div>
+    <button class="bag-btn" id="bagBtn" aria-label="Bag"><span id="bagLabel">Sac</span> <span class="bag-count" id="bagCount">0</span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow" id="heroEyebrow"></p>
+      <h1 id="heroTitle"></h1>
+      <p class="hero-sub" id="heroSub"></p>
+      <a class="btn" href="#shop" id="heroCta"></a>
+    </div>
+    <div class="hero-visual" id="heroVisual" aria-hidden="true"></div>
+  </section>
+
+  <section class="collections" id="collections" aria-labelledby="colTitle">
+    <h2 class="section-title" id="colTitle"></h2>
+    <div class="col-grid" id="colGrid"></div>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="shop-head">
+      <h2 class="section-title" id="shopTitle"></h2>
+      <div class="tools">
+        <input type="search" id="q" autocomplete="off">
+        <select id="sort"></select>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="tablist"></div>
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="btn ghost" id="moreBtn"></button></div>
+  </section>
+
+  <section class="promise" id="promise"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="foot-brand">AURÈLE</div>
+  <p id="footNote"></p>
+  <p class="tiny" id="footTiny"></p>
+</footer>
+
+<div class="overlay" id="pOverlay" hidden>
+  <div class="pdp" role="dialog" aria-modal="true" aria-labelledby="pName">
+    <button class="close" id="pClose" aria-label="Close">×</button>
+    <div class="pdp-media">
+      <img id="pImg" alt="">
+      <div class="thumbs" id="pThumbs"></div>
+    </div>
+    <div class="pdp-info">
+      <p class="eyebrow" id="pCat"></p>
+      <h3 id="pName"></h3>
+      <p class="pdp-price" id="pPrice"></p>
+      <p class="pdp-desc" id="pDesc"></p>
+      <div class="opt">
+        <div class="opt-head"><span id="pColLabel"></span><b id="pColName"></b></div>
+        <div class="swatches" id="pSwatches"></div>
+      </div>
+      <div class="opt" id="pSizeBox">
+        <div class="opt-head"><span id="pSizeLabel"></span><b id="pSizeName"></b></div>
+        <div class="sizes" id="pSizes"></div>
+      </div>
+      <div class="buy">
+        <div class="qty"><button id="qMinus" aria-label="-">−</button><span id="qVal">1</span><button id="qPlus" aria-label="+">+</button></div>
+        <button class="btn solid" id="addBtn"></button>
+      </div>
+      <ul class="pdp-points" id="pPoints"></ul>
+    </div>
+  </div>
+</div>
+
+<aside class="drawer" id="drawer" hidden>
+  <div class="drawer-bg" id="drawerBg"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true">
+    <div class="drawer-head"><h3 id="dTitle"></h3><button class="close" id="dClose" aria-label="Close">×</button></div>
+    <div class="drawer-body" id="dBody"></div>
+    <div class="drawer-foot">
+      <div class="subtotal"><span id="dSubLabel"></span><b id="dSub"></b></div>
+      <button class="btn solid wide" id="checkoutBtn"></button>
+      <p class="tiny" id="dNote"></p>
+    </div>
+  </div>
+</aside>
+
+<div class="overlay" id="coOverlay" hidden>
+  <div class="co" role="dialog" aria-modal="true">
+    <button class="close" id="coClose" aria-label="Close">×</button>
+    <h3 id="coTitle"></h3>
+    <p id="coText"></p>
+    <pre id="coSummary"></pre>
+    <button class="btn solid" id="coCopy"></button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
